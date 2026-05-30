@@ -1,0 +1,1 @@
+export default function Page() { return <main style={{background:'#0f1117',color:'#fff',minHeight:'100vh',padding:32,fontFamily:'sans-serif'}}><h1>arc-usdc-risk-copilot</h1><p>USDC wallet risk scoring copilot for Arc</p><p>Arc Chain: 5042002 • USDC gas • Agent-ready</p></main> }
